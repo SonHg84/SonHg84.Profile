@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio của Hoàng Văn Sơn, sinh viên Kỹ thuật phần mềm tại Đại học FPT, yêu thích lập trình và giải quyết bài toán thực tế.">
+  <meta name="theme-color" content="#101218">
+  <title>SonHg84.HV | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Đến nội dung</a>
+
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="SonHg84.HV, đầu trang">
+        <span class="brand-symbol" aria-hidden="true">&gt;_</span>
+        <span>SonHg84<span class="accent">.</span>HV</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+      <nav class="site-nav" id="navigation" aria-label="Điều hướng chính">
+        <a href="#projects">Dự án</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#skills">Kỹ năng</a>
+        <a class="header-contact" href="#contact">Liên hệ <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="status"><span aria-hidden="true"></span> Đang tìm cơ hội thực tập</p>
+          <h1 id="intro-title">Hoàng Văn<br>Sơn<span class="accent">.</span></h1>
+          <p class="hero-role">Sinh viên Kỹ thuật phần mềm</p>
+          <p class="hero-description">Mình yêu thích lập trình, thích tìm hiểu các bài toán thực tế và xây dựng giải pháp hữu ích cho mọi người.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#projects">Xem dự án <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="https://github.com/SonHg84" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="editor" aria-hidden="true">
+          <div class="editor-top">
+            <span class="window-dots"><i></i><i></i><i></i></span>
+            <span>profile.js</span>
+            <span class="editor-language">JS</span>
+          </div>
+          <div class="editor-code">
+            <div><span class="line-number">01</span><code><b>const</b> <strong>developer</strong> = {</code></div>
+            <div><span class="line-number">02</span><code>&nbsp;&nbsp;<em>name</em>: <span class="code-string">"Hoàng Văn Sơn"</span>,</code></div>
+            <div><span class="line-number">03</span><code>&nbsp;&nbsp;<em>interests</em>: [</code></div>
+            <div><span class="line-number">04</span><code>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"Lập trình"</span>,</code></div>
+            <div><span class="line-number">05</span><code>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"Giải quyết vấn đề"</span></code></div>
+            <div><span class="line-number">06</span><code>&nbsp;&nbsp;],</code></div>
+            <div><span class="line-number">07</span><code>&nbsp;&nbsp;<em>goal</em>: <span class="code-string">"Tạo giải pháp hữu ích"</span></code></div>
+            <div><span class="line-number">08</span><code>};</code></div>
+          </div>
+          <div class="editor-bottom"><span><i></i> JavaScript</span><span>UTF-8</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Portfolio</p>
+          <h2 id="projects-title">Dự án đã làm<span class="accent">.</span></h2>
+        </div>
+      </div>
+
+      <article class="project-card project-featured" aria-labelledby="vietfresh-title">
+        <figure class="project-visual visual-market">
+          <a class="project-image" href="assets/vietfreshhub.jpg" data-preview>
+            <img src="assets/vietfreshhub.jpg" alt="Ảnh banner trang chủ VietFreshHub" width="2172" height="724">
+            <span class="image-action">Phóng to <span aria-hidden="true">⤢</span></span>
+          </a>
+          <figcaption>VietFreshHub · Ảnh banner từ mã nguồn dự án</figcaption>
+        </figure>
+        <div class="project-body">
+          <p class="project-context"><span class="project-dot"></span> Dự án nhóm · Backend Developer</p>
+          <h3 id="vietfresh-title">VietFreshHub</h3>
+          <p>Sàn thương mại điện tử thực phẩm tươi hỗ trợ nhiều cửa hàng, với danh mục sản phẩm, quản lý tồn kho theo lô và xử lý đơn hàng.</p>
+          <ul class="highlights">
+            <li>Thiết kế cơ sở dữ liệu và viết script khởi tạo SQL Server.</li>
+            <li>Phát triển quản lý sản phẩm, biến thể và tồn kho theo lô.</li>
+            <li>Xử lý giữ và trừ tồn khi đặt hàng, triển khai CI/CD cơ bản.</li>
+          </ul>
+          <ul class="tags" aria-label="Công nghệ VietFreshHub">
+            <li>Java 21</li><li>Spring Boot</li><li>SQL Server</li><li>Thymeleaf</li><li>Docker</li>
+          </ul>
+          <div class="project-links">
+            <a class="text-link" href="#vietfresh-details" data-open-details>Xem phần đóng góp <span aria-hidden="true">↓</span></a>
+            <a class="text-link link-muted" href="https://github.com/tuanhung1710/VietFreshHub" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <details class="contribution" id="vietfresh-details">
+          <summary>Chi tiết công việc tại VietFreshHub</summary>
+          <div class="contribution-content">
+            <dl class="work-list">
+              <div><dt>Cơ sở dữ liệu</dt><dd>Thiết kế schema và quan hệ giữa các bảng trong SQL Server, chuẩn bị script khởi tạo và dữ liệu mẫu.</dd></div>
+              <div><dt>Sản phẩm và biến thể</dt><dd>Phát triển chức năng thêm, sửa, cập nhật trạng thái, tìm kiếm và lọc. Xây dựng màn hình quản lý sản phẩm và tồn kho với Thymeleaf.</dd></div>
+              <div><dt>Tồn kho và đơn hàng</dt><dd>Xử lý nhập kho, điều chỉnh số lượng, theo dõi hạn sử dụng và lịch sử giao dịch theo lô. Giữ và trừ tồn khi xử lý đơn, kiểm tra dữ liệu và quyền sở hữu theo cửa hàng.</dd></div>
+              <div><dt>Tích hợp và CI/CD</dt><dd>Phối hợp tích hợp mã với Git và GitHub. Dùng GitHub Actions để build, kiểm tra Docker image và đưa image lên GitHub Container Registry.</dd></div>
+              <div><dt>Triển khai</dt><dd>Chạy ứng dụng trên Ubuntu VM với Docker Compose và Nginx. Cấu hình tự động cập nhật, kiểm tra tình trạng ứng dụng, sao lưu cơ sở dữ liệu và rollback khi triển khai lỗi.</dd></div>
+            </dl>
+          </div>
+        </details>
+      </article>
+
+      <div class="project-grid">
+        <article class="project-card" aria-labelledby="vebinh-title">
+          <figure class="project-visual visual-cyber">
+            <a class="project-image" href="assets/ve-binh-so.jpg" data-preview>
+              <img src="assets/ve-binh-so.jpg" alt="Giao diện trang chủ Vệ Binh Số" width="1440" height="810" loading="lazy">
+              <span class="image-action">Phóng to <span aria-hidden="true">⤢</span></span>
+            </a>
+          </figure>
+          <div class="project-body">
+            <p class="project-context"><span class="project-dot"></span> Dự án môn học SSG104 · Đại học FPT</p>
+            <h3 id="vebinh-title">Vệ Binh Số</h3>
+            <p>Website giúp người dùng nhận diện lừa đảo trực tuyến và tìm hiểu cách ứng phó qua các tình huống thực tế.</p>
+            <ul class="tags" aria-label="Công nghệ Vệ Binh Số"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="dienlanh-title">
+          <figure class="project-visual visual-service">
+            <a class="project-image" href="assets/dien-lanh-bach-khoa.jpg" data-preview>
+              <img src="assets/dien-lanh-bach-khoa.jpg" alt="Giao diện trang chủ Điện lạnh Bách Khoa K3" width="1264" height="711" loading="lazy">
+              <span class="image-action">Phóng to <span aria-hidden="true">⤢</span></span>
+            </a>
+          </figure>
+          <div class="project-body">
+            <p class="project-context"><span class="project-dot"></span> Dự án khách hàng · Thực hiện độc lập</p>
+            <h3 id="dienlanh-title">Điện lạnh Bách Khoa K3</h3>
+            <p>Landing page dịch vụ điện lạnh do mình xây dựng từ đầu đến cuối. Website giúp khách xem dịch vụ, tra bảng giá và tìm thông tin liên hệ.</p>
+            <ul class="tags" aria-label="Công nghệ Điện lạnh Bách Khoa K3"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell profile" id="about" aria-labelledby="about-title">
+      <div class="profile-copy">
+        <p class="eyebrow">Giới thiệu</p>
+        <h2 id="about-title">Về mình<span class="accent">.</span></h2>
+        <p>Mình học Kỹ thuật phần mềm tại Đại học FPT từ năm 2023. Khi làm một dự án, mình thích bắt đầu từ khó khăn người dùng gặp phải rồi tìm cách giải quyết bằng phần mềm.</p>
+        <p>Với VietFreshHub, mình xây dựng tính năng để người bán theo dõi hàng theo lô. Với Điện lạnh Bách Khoa K3, mình làm website để khách dễ xem dịch vụ, tra bảng giá và liên hệ.</p>
+      </div>
+      <dl class="profile-facts">
+        <div><dt>Học vấn</dt><dd>Đại học FPT</dd></div>
+        <div><dt>Chuyên ngành</dt><dd>Kỹ thuật phần mềm</dd></div>
+        <div><dt>Tiếng Anh</dt><dd>B2 · VSTEP</dd></div>
+      </dl>
+    </section>
+
+    <section class="section shell skills" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Kỹ năng<span class="accent">.</span></h2>
+      <div class="skill-grid">
+        <div class="skill-card"><h3>Backend &amp; dữ liệu</h3><p>Java 21, OOP, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, SQL Server</p></div>
+        <div class="skill-card"><h3>Frontend</h3><p>HTML, CSS, JavaScript, Thymeleaf, Bootstrap</p></div>
+        <div class="skill-card"><h3>Công cụ &amp; triển khai</h3><p>Git, GitHub, Maven, GitHub Actions, Docker Compose, Ubuntu, Nginx</p></div>
+      </div>
+    </section>
+
+    <section class="section shell" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow">Liên hệ</p>
+          <h2 id="contact-title">Trao đổi với mình<span class="accent">.</span></h2>
+          <dl class="contact-details">
+            <div><dt>Email</dt><dd><a id="email-address" href="mailto:sonhv2k5@gmail.com">sonhv2k5@gmail.com</a></dd></div>
+            <div><dt>Website</dt><dd><a href="https://sonhg84.ap.vn/" target="_blank" rel="noopener noreferrer">sonhg84.ap.vn <span aria-hidden="true">↗</span></a></dd></div>
+            <div><dt>Điện thoại</dt><dd><a href="tel:+84359107806">0359107806</a></dd></div>
+            <div><dt>Địa chỉ</dt><dd>Hồng Vân, Hà Nội</dd></div>
+          </dl>
+        </div>
+        <div class="contact-actions">
+          <div class="actions">
+            <a class="button button-primary" href="mailto:sonhv2k5@gmail.com">Gửi email <span aria-hidden="true">↗</span></a>
+            <button class="button button-secondary" id="copy-email" type="button" hidden>Sao chép email</button>
+          </div>
+          <p class="copy-feedback" id="copy-feedback" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>Hoàng Văn Sơn</span>
+      <a class="text-link link-muted" href="#top">Về đầu trang <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog class="image-dialog" id="image-dialog" aria-labelledby="image-title">
+    <div class="dialog-top">
+      <h2 id="image-title"></h2>
+      <form method="dialog"><button class="dialog-close" type="submit" aria-label="Đóng ảnh">×</button></form>
+    </div>
+    <img id="preview-image" alt="">
+  </dialog>
+</body>
+</html>
