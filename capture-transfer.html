@@ -1,0 +1,16 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Lưu ảnh trang chủ</title>
+<label>Dữ liệu ảnh <textarea id="capture"></textarea></label>
+<button id="save" type="button">Lưu ảnh</button>
+<script>
+  document.querySelector("#save").addEventListener("click", () => {
+    const input = document.querySelector("#capture");
+    const bytes = Uint8Array.from(atob(input.value), (character) => character.charCodeAt(0));
+    const data = new Blob([bytes], { type: "image/jpeg" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(data);
+    link.download = "dien-lanh-trang-chu-capture.jpg";
+    link.click();
+  });
+</script>
