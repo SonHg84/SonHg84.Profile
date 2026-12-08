@@ -3,205 +3,138 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio của Hoàng Văn Sơn, sinh viên Kỹ thuật phần mềm tại Đại học FPT, yêu thích lập trình và giải quyết bài toán thực tế.">
-  <meta name="theme-color" content="#101218">
-  <title>SonHg84.HV | Portfolio</title>
+  <meta name="description" content="Hoàng Văn Sơn — sinh viên Kỹ thuật phần mềm tại Đại học FPT, định hướng Java Backend. Khám phá hành trình, kỹ năng và các dự án VietFreshHub, Vệ Binh Số, Điện lạnh Bách Khoa K3.">
+  <meta name="theme-color" content="#0b0b0c">
+  <title>Hoàng Văn Sơn | Portfolio</title>
+  <link rel="icon" href="assets/hvs-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Đến nội dung</a>
+  <a class="skip-link" href="#main" data-en="Skip to content">Đến nội dung</a>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5m-4-14-2 18"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 9 5v8l-9 5-9-5V8l9-5ZM3 8l9 5 9-5M12 13v8M7.5 5.5l9 5"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></symbol>
+    <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="19" r="3"/><path d="M6 8v8m0-3c7 0 12 0 12-4"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m5 6 6 6-6 6m9 0h6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 5v-4c0-1-.3-2-1-2.5 4-.5 6-2 6-6 0-1.5-.5-2.5-1.5-3.5.3-1 .3-2-.2-3-1 0-2 .5-3 1.3a12 12 0 0 0-6.6 0C7.7 3.5 6.7 3 5.7 3c-.5 1-.5 2-.2 3C4.5 7 4 8 4 9.5c0 4 2 5.5 6 6-.7.5-1 1.5-1 2.5v4"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c4 3 8 3 12 0v-6m4-2v8"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M12 6.5h5M12 17.5h5"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.8 7.2L22 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8L12 2Z"/></symbol>
+  </svg>
 
   <header class="site-header" id="top">
     <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="SonHg84.HV, đầu trang">
-        <span class="brand-symbol" aria-hidden="true">&gt;_</span>
-        <span>SonHg84<span class="accent">.</span>HV</span>
+      <a class="brand" href="#top" aria-label="SonHg84, đầu trang">
+        <span class="identity-mark identity-mark--brand" aria-hidden="true">HVS</span>
+        <span class="brand-copy"><strong>Hoàng Văn Sơn</strong><small>[ JAVA / WEB DEVELOPER ]</small></span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
-      <nav class="site-nav" id="navigation" aria-label="Điều hướng chính">
-        <a href="#projects">Dự án</a>
-        <a href="#about">Giới thiệu</a>
-        <a href="#skills">Kỹ năng</a>
-        <a class="header-contact" href="#contact">Liên hệ <span aria-hidden="true">↗</span></a>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a class="active" href="#journey" data-en="Journey">Hành trình</a>
+        <a href="#projects" data-en="Projects">Dự án</a>
+        <a href="#skills" data-en="Skills">Kỹ năng</a>
+        <a href="#about" data-en="About">Giới thiệu</a>
+        <a href="#contact" data-en="Contact">Liên hệ</a>
       </nav>
+      <div class="header-actions">
+        <span class="availability"><i></i><span data-en="OPEN TO INTERNSHIP">TÌM CƠ HỘI THỰC TẬP</span></span>
+        <button class="language-switch" id="language-switch" type="button" aria-label="Switch to English"><span class="selected" data-language="vi">VI</span><span class="language-divider">/</span><span data-language="en">EN</span></button>
+        <a class="button button-small button-outline" href="#about"><span data-en="View profile">Xem hồ sơ</span><svg class="icon"><use href="#i-external"/></svg></a>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="intro-title">
-      <div class="shell hero-inner">
-        <div class="hero-copy">
-          <p class="status"><span aria-hidden="true"></span> Đang tìm cơ hội thực tập</p>
-          <h1 id="intro-title">Hoàng Văn Sơn<span class="accent">.</span></h1>
-          <p class="hero-role">Sinh viên Kỹ thuật phần mềm</p>
-          <p class="hero-description">Mình yêu thích lập trình, thích tìm hiểu các bài toán thực tế và xây dựng giải pháp hữu ích cho mọi người.</p>
-          <div class="actions">
-            <a class="button button-primary" href="#projects">Xem dự án <span aria-hidden="true">↓</span></a>
-            <a class="button button-secondary" href="https://github.com/SonHg84" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-
-        <div class="editor" aria-hidden="true">
-          <div class="editor-top">
-            <span class="window-dots"><i></i><i></i><i></i></span>
-            <span>profile.js</span>
-            <span class="editor-language">JS</span>
-          </div>
-          <div class="editor-code">
-            <div><span class="line-number">01</span><code><b>const</b> <strong>developer</strong> = {</code></div>
-            <div><span class="line-number">02</span><code>&nbsp;&nbsp;<em>name</em>: <span class="code-string">"Hoàng Văn Sơn"</span>,</code></div>
-            <div><span class="line-number">03</span><code>&nbsp;&nbsp;<em>interests</em>: [</code></div>
-            <div><span class="line-number">04</span><code>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"Lập trình"</span>,</code></div>
-            <div><span class="line-number">05</span><code>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"Giải quyết vấn đề"</span></code></div>
-            <div><span class="line-number">06</span><code>&nbsp;&nbsp;],</code></div>
-            <div><span class="line-number">07</span><code>&nbsp;&nbsp;<em>goal</em>: <span class="code-string">"Tạo giải pháp hữu ích"</span></code></div>
-            <div><span class="line-number">08</span><code>};</code></div>
-          </div>
-          <div class="editor-bottom"><span><i></i> JavaScript</span><span>UTF-8</span></div>
+    <section class="hero shell" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <p class="eyebrow">HOÀNG VĂN SƠN <span>·</span> SONHG84</p>
+        <h1 id="intro-title">HOÀNG VĂN SƠN<span class="title-slash"> //</span><br><span class="hero-subtitle">SOFTWARE ENGINEER</span></h1>
+        <p class="hero-description" data-en="From the first lines of code to useful, real-world products.">Từ những dòng code đầu tiên đến những sản phẩm giải quyết bài toán thực tế.</p>
+        <p class="role-badge"><svg class="icon"><use href="#i-code"/></svg><span data-en="Java Backend Developer / Software Engineering Student at FPT University">Java Backend Developer / Sinh viên Kỹ thuật phần mềm · Đại học FPT</span></p>
+        <div class="actions">
+          <a class="button button-outline" href="#projects"><span data-en="Explore my work">Khám phá dự án</span><svg class="icon"><use href="#i-external"/></svg></a>
         </div>
       </div>
-    </section>
-
-    <section class="section shell" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">Portfolio</p>
-          <h2 id="projects-title">Dự án đã làm<span class="accent">.</span></h2>
-        </div>
-      </div>
-
-      <article class="project-card project-featured" aria-labelledby="vietfresh-title">
-        <figure class="project-visual visual-market">
-          <a class="project-image" href="assets/vietfreshhub.jpg" data-preview>
-            <img src="assets/vietfreshhub.jpg" alt="Giao diện trang chủ VietFreshHub" width="2880" height="1800">
-            <span class="image-action">Phóng to <span aria-hidden="true">⤢</span></span>
-          </a>
-          <figcaption>Trang chủ VietFreshHub · Dữ liệu mẫu</figcaption>
-        </figure>
-        <div class="project-body">
-          <p class="project-context"><span class="project-dot"></span> Dự án nhóm · Backend Developer</p>
-          <h3 id="vietfresh-title">VietFreshHub</h3>
-          <p>Sàn thương mại điện tử thực phẩm tươi hỗ trợ nhiều cửa hàng, với danh mục sản phẩm, quản lý tồn kho theo lô và xử lý đơn hàng.</p>
-          <ul class="highlights">
-            <li>Thiết kế cơ sở dữ liệu và viết script khởi tạo SQL Server.</li>
-            <li>Phát triển quản lý sản phẩm, biến thể và tồn kho theo lô.</li>
-            <li>Xử lý giữ và trừ tồn khi đặt hàng, triển khai CI/CD cơ bản.</li>
-          </ul>
-          <ul class="tags" aria-label="Công nghệ VietFreshHub">
-            <li>Java 21</li><li>Spring Boot</li><li>SQL Server</li><li>Thymeleaf</li><li>Docker</li>
-          </ul>
-          <div class="project-links">
-            <a class="text-link" href="#vietfresh-details" data-open-details>Xem phần đóng góp <span aria-hidden="true">↓</span></a>
-            <a class="text-link link-muted" href="https://github.com/tuanhung1710/VietFreshHub" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <details class="contribution" id="vietfresh-details">
-          <summary>Chi tiết công việc tại VietFreshHub</summary>
-          <div class="contribution-content">
-            <dl class="work-list">
-              <div><dt>Cơ sở dữ liệu</dt><dd>Thiết kế schema và quan hệ giữa các bảng trong SQL Server, chuẩn bị script khởi tạo và dữ liệu mẫu.</dd></div>
-              <div><dt>Sản phẩm và biến thể</dt><dd>Phát triển chức năng thêm, sửa, cập nhật trạng thái, tìm kiếm và lọc. Xây dựng màn hình quản lý sản phẩm và tồn kho với Thymeleaf.</dd></div>
-              <div><dt>Tồn kho và đơn hàng</dt><dd>Xử lý nhập kho, điều chỉnh số lượng, theo dõi hạn sử dụng và lịch sử giao dịch theo lô. Giữ và trừ tồn khi xử lý đơn, kiểm tra dữ liệu và quyền sở hữu theo cửa hàng.</dd></div>
-              <div><dt>Tích hợp và CI/CD</dt><dd>Phối hợp tích hợp mã với Git và GitHub. Dùng GitHub Actions để build, kiểm tra Docker image và đưa image lên GitHub Container Registry.</dd></div>
-              <div><dt>Triển khai</dt><dd>Chạy ứng dụng trên Ubuntu VM với Docker Compose và Nginx. Cấu hình tự động cập nhật, kiểm tra tình trạng ứng dụng, sao lưu cơ sở dữ liệu và rollback khi triển khai lỗi.</dd></div>
-            </dl>
-          </div>
-        </details>
-      </article>
-
-      <div class="project-grid">
-        <article class="project-card" aria-labelledby="vebinh-title">
-          <figure class="project-visual visual-cyber">
-            <a class="project-image" href="assets/ve-binh-so.jpg" data-preview>
-              <img src="assets/ve-binh-so.jpg" alt="Giao diện trang chủ Vệ Binh Số" width="1440" height="810" loading="lazy">
-              <span class="image-action">Phóng to <span aria-hidden="true">⤢</span></span>
-            </a>
-          </figure>
-          <div class="project-body">
-            <p class="project-context"><span class="project-dot"></span> Dự án môn học SSG104 · Đại học FPT</p>
-            <h3 id="vebinh-title">Vệ Binh Số</h3>
-            <p>Website giúp người dùng nhận diện lừa đảo trực tuyến và tìm hiểu cách ứng phó qua các tình huống thực tế.</p>
-            <ul class="tags" aria-label="Công nghệ Vệ Binh Số"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          </div>
-        </article>
-
-        <article class="project-card" aria-labelledby="dienlanh-title">
-          <figure class="project-visual visual-service">
-            <a class="project-image" href="assets/dien-lanh-bach-khoa.jpg" data-preview>
-              <img src="assets/dien-lanh-bach-khoa.jpg" alt="Giao diện trang chủ Điện lạnh Bách Khoa K3" width="1264" height="711" loading="lazy">
-              <span class="image-action">Phóng to <span aria-hidden="true">⤢</span></span>
-            </a>
-          </figure>
-          <div class="project-body">
-            <p class="project-context"><span class="project-dot"></span> Dự án khách hàng · Thực hiện độc lập</p>
-            <h3 id="dienlanh-title">Điện lạnh Bách Khoa K3</h3>
-            <p>Landing page dịch vụ điện lạnh do mình xây dựng từ đầu đến cuối. Website giúp khách xem dịch vụ, tra bảng giá và tìm thông tin liên hệ.</p>
-            <ul class="tags" aria-label="Công nghệ Điện lạnh Bách Khoa K3"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section shell profile" id="about" aria-labelledby="about-title">
-      <div class="profile-copy">
-        <p class="eyebrow">Giới thiệu</p>
-        <h2 id="about-title">Về mình<span class="accent">.</span></h2>
-        <p>Mình học Kỹ thuật phần mềm tại Đại học FPT từ năm 2023. Khi làm một dự án, mình thích bắt đầu từ khó khăn người dùng gặp phải rồi tìm cách giải quyết bằng phần mềm.</p>
-        <p>Với VietFreshHub, mình xây dựng tính năng để người bán theo dõi hàng theo lô. Với Điện lạnh Bách Khoa K3, mình làm website để khách dễ xem dịch vụ, tra bảng giá và liên hệ.</p>
-      </div>
-      <dl class="profile-facts">
-        <div><dt>Học vấn</dt><dd>Đại học FPT</dd></div>
-        <div><dt>Chuyên ngành</dt><dd>Kỹ thuật phần mềm</dd></div>
-        <div><dt>Tiếng Anh</dt><dd>B2 · VSTEP</dd></div>
+      <dl class="hero-stats" aria-label="Thông tin nhanh">
+        <div><dt><svg class="icon"><use href="#i-cap"/></svg><strong>2023</strong></dt><dd data-en="Started at FPT">Bắt đầu tại FPT</dd></div>
+        <div><dt><svg class="icon"><use href="#i-box"/></svg><strong>03</strong></dt><dd data-en="Featured projects">Dự án nổi bật</dd></div>
+        <div><dt><svg class="icon"><use href="#i-code"/></svg><strong>Java</strong></dt><dd data-en="Backend focus">Định hướng Backend</dd></div>
+        <div><dt><svg class="icon"><use href="#i-globe"/></svg><strong>B2</strong></dt><dd data-en="VSTEP English">Tiếng Anh VSTEP</dd></div>
       </dl>
     </section>
 
-    <section class="section shell skills" id="skills" aria-labelledby="skills-title">
-      <h2 id="skills-title">Kỹ năng<span class="accent">.</span></h2>
-      <div class="skill-grid">
-        <div class="skill-card"><h3>Backend &amp; dữ liệu</h3><p>Java 21, OOP, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, SQL Server</p></div>
-        <div class="skill-card"><h3>Frontend</h3><p>HTML, CSS, JavaScript, Thymeleaf, Bootstrap</p></div>
-        <div class="skill-card"><h3>Công cụ &amp; triển khai</h3><p>Git, GitHub, Maven, GitHub Actions, Docker Compose, Ubuntu, Nginx</p></div>
+    <section class="journey-section shell" id="journey" aria-labelledby="journey-title">
+      <div class="journey-main">
+        <div class="section-heading compact-heading">
+          <div><p class="section-index">01 / JOURNEY</p><h2 id="journey-title" data-en="MY DEVELOPMENT JOURNEY">DÒNG THỜI GIAN HÀNH TRÌNH</h2><p class="section-description" data-en="Select a milestone to explore my journey.">Chọn một cột mốc để khám phá hành trình của mình.</p></div>
+          <span class="section-coordinate" data-en="05 SEMESTERS / 2025 — 2026">05 HỌC KỲ / 2025 — 2026</span>
+        </div>
+        <div class="timeline timeline-five"><svg class="timeline-path" viewBox="0 0 1000 110" preserveAspectRatio="none" aria-hidden="true"><path d="M10 83H130C170 83 170 63 212 63H332C372 63 372 43 414 43H534C574 43 574 23 616 23H818"/><path class="future-path" d="M818 23H985"/></svg>
+<div class="milestone active" data-stage="0"><span class="milestone-period" data-en="SEM 01 / SPRING 2025">KỲ 01 / SPRING 2025</span><span class="timeline-node" aria-hidden="true"></span><button class="milestone-card" type="button" aria-pressed="true"><span class="milestone-number">01</span><h3 data-en="Programming foundations">Nền tảng lập trình</h3><span class="milestone-icons" aria-hidden="true"><svg class="icon"><use href="#i-code"/></svg><svg class="icon"><use href="#i-cap"/></svg></span><p data-en="PRF192, CSI106 and CEA201: programming, computer science and computer architecture.">PRF192, CSI106, CEA201: cơ sở lập trình, khoa học máy tính và kiến trúc máy tính.</p><span class="milestone-detail" data-en="EXPLORE SEMESTER ↗">KHÁM PHÁ HỌC KỲ ↗</span></button></div>
+<div class="milestone" data-stage="1"><span class="milestone-period" data-en="SEM 02 / SUMMER 2025">KỲ 02 / SUMMER 2025</span><span class="timeline-node" aria-hidden="true"></span><button class="milestone-card" type="button" aria-pressed="false"><span class="milestone-number">02</span><h3 data-en="Java OOP &amp; web design">Java OOP &amp; thiết kế Web</h3><span class="milestone-icons" aria-hidden="true"><svg class="icon"><use href="#i-code"/></svg><svg class="icon"><use href="#i-globe"/></svg></span><p data-en="PRO192 and WED201c: object-oriented programming and web design, alongside networking and operating systems.">PRO192, WED201c: lập trình hướng đối tượng và thiết kế Web. Bổ sung mạng máy tính, hệ điều hành.</p><span class="milestone-detail" data-en="EXPLORE SEMESTER ↗">KHÁM PHÁ HỌC KỲ ↗</span></button></div>
+<div class="milestone" data-stage="2"><span class="milestone-period" data-en="SEM 03 / FALL 2025">KỲ 03 / FALL 2025</span><span class="timeline-node" aria-hidden="true"></span><button class="milestone-card" type="button" aria-pressed="false"><span class="milestone-number">03</span><h3 data-en="Algorithms &amp; databases">Thuật toán &amp; dữ liệu</h3><span class="milestone-icons" aria-hidden="true"><svg class="icon"><use href="#i-db"/></svg><svg class="icon"><use href="#i-code"/></svg></span><p data-en="CSD201, DBI202 and LAB211: data structures, algorithms, databases and hands-on Java OOP.">CSD201, DBI202, LAB211: cấu trúc dữ liệu, thuật toán, cơ sở dữ liệu và thực hành OOP với Java.</p><span class="milestone-detail" data-en="EXPLORE SEMESTER ↗">KHÁM PHÁ HỌC KỲ ↗</span></button></div>
+<div class="milestone" data-stage="3"><span class="milestone-period" data-en="SEM 04 / SPRING 2026">KỲ 04 / SPRING 2026</span><span class="timeline-node" aria-hidden="true"></span><button class="milestone-card" type="button" aria-pressed="false"><span class="milestone-number">04</span><h3 data-en="Java web applications">Ứng dụng Java Web</h3><span class="milestone-icons" aria-hidden="true"><svg class="icon"><use href="#i-server"/></svg><svg class="icon"><use href="#i-globe"/></svg></span><p data-en="PRJ301: Java web development. SWE202c and SSG104: software engineering, communication and teamwork.">PRJ301: phát triển ứng dụng Java Web. SWE202c, SSG104: kỹ thuật phần mềm, giao tiếp và làm việc nhóm.</p><span class="milestone-detail" data-en="EXPLORE SEMESTER ↗">KHÁM PHÁ HỌC KỲ ↗</span></button></div>
+<div class="milestone" data-stage="4"><span class="milestone-period" data-en="SEM 05 / FALL 2026">KỲ 05 / FALL 2026</span><span class="timeline-node" aria-hidden="true"></span><button class="milestone-card" type="button" aria-pressed="false"><span class="milestone-number">05</span><h3 data-en="Software development">Phát triển phần mềm</h3><span class="milestone-icons" aria-hidden="true"><svg class="icon"><use href="#i-branch"/></svg><svg class="icon"><use href="#i-code"/></svg></span><p data-en="Completed four courses covering software projects, requirements, testing and frontend development with React.">Hoàn thành bốn môn về dự án phần mềm, phân tích yêu cầu, kiểm thử và phát triển frontend với React.</p><span class="milestone-detail" data-en="EXPLORE SEMESTER ↗">KHÁM PHÁ HỌC KỲ ↗</span></button></div>
+</div></div>
+      <aside class="journey-panels">
+        <div class="terminal">
+          <div class="window-bar"><span data-en="Semester overview">Nội dung học kỳ</span></div>
+          <div class="terminal-output" id="terminal-output" role="status" aria-live="polite"></div>
+          <div class="terminal-footer"><span><i></i><span data-en="Always learning">Luôn học hỏi</span></span><span id="stage-counter">01 / 05</span></div>
+        </div>
+        <aside class="stack-map" aria-labelledby="stack-title">
+  <h3 id="stack-title" data-en="Java Backend · VietFreshHub">Java Backend · VietFreshHub</h3>
+  <p class="stack-caption" data-en="I used Spring Boot and Spring Data JPA to build product and batch inventory management features, and designed the SQL Server database.">Mình dùng Spring Boot và Spring Data JPA để xây dựng chức năng quản lý sản phẩm và tồn kho theo lô, đồng thời thiết kế cơ sở dữ liệu SQL Server.</p>
+  <ul class="tags capability-tags">
+    <li>Java 21</li>
+    <li>Spring Boot</li>
+    <li>Spring Data JPA</li>
+    <li>SQL Server</li>
+  </ul>
+</aside>
+      </aside>
+    </section>
+
+    <div class="journey-strip"><div class="shell strip-inner"><a class="github-strip" href="https://github.com/SonHg84" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-github"/></svg><span data-en="Code, learn &amp; build in public.">Code, học hỏi &amp; xây dựng mỗi ngày.</span><span class="mono">github.com/SonHg84 ↗</span></a><span class="strip-note">LESS TALK. MORE BUILDING.</span></div></div>
+
+    <section class="section shell" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="section-index">02 / SELECTED WORK</p><h2 id="projects-title" data-en="Ideas, brought to life.">Những ý tưởng thành hình.</h2><p class="section-description" data-en="Academic projects and practical work, with a focus on my contributions.">Dự án học tập và thực tế, với những phần việc mình trực tiếp đóng góp.</p></div><a class="text-link" href="https://github.com/SonHg84" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#i-external"/></svg></a></div>
+      <article class="featured-project" aria-labelledby="vietfresh-title">
+        <figure class="featured-visual"><div class="project-browser"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>VietFreshHub / home</span><svg class="icon"><use href="#i-globe"/></svg></div><a class="project-image" href="assets/vietfreshhub.jpg" data-preview><img src="assets/vietfreshhub.jpg" alt="Giao diện trang chủ VietFreshHub" width="2880" height="1800"><span class="image-action"><span data-en="View screenshot">Xem giao diện</span><svg class="icon"><use href="#i-external"/></svg></span></a><figcaption><span class="project-identifier">PROJECT_01</span><span data-en="Multi-vendor fresh food marketplace">Sàn thương mại điện tử thực phẩm tươi</span></figcaption></figure>
+        <div class="featured-copy"><p class="project-context"><span class="small-dot"></span><span data-en="FEATURED PROJECT / BACKEND DEVELOPER">DỰ ÁN NỔI BẬT / BACKEND DEVELOPER</span></p><h3 id="vietfresh-title">VietFreshHub<span class="muted">.</span></h3><p data-en="A fresh food marketplace supporting multiple stores, product variants, batch inventory and order processing.">Nền tảng thực phẩm tươi hỗ trợ nhiều cửa hàng, quản lý sản phẩm, biến thể, tồn kho theo lô và xử lý đơn hàng.</p><ul class="project-highlights"><li data-en="Designed the SQL Server database and initialization scripts.">Thiết kế cơ sở dữ liệu SQL Server và script khởi tạo.</li><li data-en="Built product, variant and batch inventory management.">Phát triển quản lý sản phẩm, biến thể và tồn kho theo lô.</li><li data-en="Handled stock reservation and release; contributed to CI/CD.">Xử lý giữ, trả tồn kho; tham gia triển khai CI/CD.</li></ul><ul class="tags" aria-label="Công nghệ VietFreshHub"><li>Java 21</li><li>Spring Boot</li><li>SQL Server</li><li>Thymeleaf</li><li>Docker</li></ul><div class="project-links"><a class="button button-primary" href="#vietfresh-details" data-open-details><span data-en="My contributions">Phần mình đóng góp</span><svg class="icon"><use href="#i-arrow"/></svg></a><a class="text-link" href="https://github.com/tuanhung1710/VietFreshHub" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-github"/></svg><span data-en="Source code">Mã nguồn</span><svg class="icon"><use href="#i-external"/></svg></a></div></div>
+        <details class="contribution" id="vietfresh-details"><summary><span data-en="Explore my work at VietFreshHub">Chi tiết công việc tại VietFreshHub</span><span aria-hidden="true">+</span></summary><dl class="work-list"><div><dt data-en="Database">Cơ sở dữ liệu</dt><dd data-en="Designed the schema and table relationships; prepared SQL Server initialization scripts and sample data.">Thiết kế schema, quan hệ giữa các bảng; chuẩn bị script khởi tạo SQL Server và dữ liệu mẫu.</dd></div><div><dt data-en="Products &amp; inventory">Sản phẩm &amp; tồn kho</dt><dd data-en="Built product and variant management, search, filters and Thymeleaf screens. Tracked batch quantities, expiry dates and inventory transactions.">Phát triển quản lý sản phẩm, biến thể, tìm kiếm, bộ lọc và giao diện Thymeleaf. Theo dõi số lượng, hạn sử dụng và lịch sử giao dịch theo lô.</dd></div><div><dt data-en="Order processing">Xử lý đơn hàng</dt><dd data-en="Handled stock reservation and release during order processing, validated input and checked ownership by store.">Xử lý giữ và trả tồn khi đặt hàng, kiểm tra dữ liệu đầu vào và quyền sở hữu theo cửa hàng.</dd></div><div><dt>CI/CD &amp; Deployment</dt><dd data-en="Used GitHub Actions to build Docker images and push them to GHCR. Deployed with Docker Compose and Nginx on Ubuntu, including health checks, backups and rollback.">Dùng GitHub Actions build Docker image và đẩy lên GHCR. Triển khai với Docker Compose, Nginx trên Ubuntu; kiểm tra tình trạng ứng dụng, sao lưu và rollback.</dd></div></dl></details>
+      </article>
+      <div class="project-grid">
+        <article class="project-card"><figure><a class="project-image" href="assets/ve-binh-so.jpg" data-preview><img src="assets/ve-binh-so.jpg" alt="Giao diện trang chủ Vệ Binh Số" width="1440" height="810" loading="lazy"><span class="image-action"><span data-en="View screenshot">Xem giao diện</span><svg class="icon"><use href="#i-external"/></svg></span></a></figure><div class="project-card-body"><p class="project-context"><span class="project-identifier">PROJECT_02</span><span data-en="SSG104 / FPT UNIVERSITY">SSG104 / ĐẠI HỌC FPT</span></p><h3 data-en="Ve Binh So">Vệ Binh Số</h3><p data-en="I built the interface for a project about recognizing online scams.">Mình xây dựng giao diện cho dự án về nhận diện lừa đảo trực tuyến.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div></article>
+        <article class="project-card"><figure><a class="project-image" href="assets/dien-lanh-bach-khoa.jpg" data-preview><img src="assets/dien-lanh-bach-khoa.jpg" alt="Giao diện trang chủ Điện lạnh Bách Khoa K3" width="1264" height="711" loading="lazy"><span class="image-action"><span data-en="View screenshot">Xem giao diện</span><svg class="icon"><use href="#i-external"/></svg></span></a></figure><div class="project-card-body"><p class="project-context"><span class="project-identifier">PROJECT_03</span><span data-en="CLIENT PROJECT / INDEPENDENT">DỰ ÁN KHÁCH HÀNG / ĐỘC LẬP</span></p><h3 data-en="Bach Khoa K3 Refrigeration">Điện lạnh Bách Khoa K3</h3><p data-en="I built the interface for a refrigeration service landing page.">Mình xây dựng giao diện trang giới thiệu dịch vụ điện lạnh.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div></article>
       </div>
     </section>
 
-    <section class="section shell" id="contact" aria-labelledby="contact-title">
+    <section class="section shell" id="skills" aria-labelledby="skills-title"><div class="section-heading"><div><p class="section-index">03 / TOOLKIT</p><h2 id="skills-title" data-en="Tools I build with.">Công cụ mình sử dụng.</h2></div><span class="section-coordinate" data-en="LEARN → APPLY → IMPROVE">HỌC → ÁP DỤNG → CẢI THIỆN</span></div><div class="skill-grid"><article class="skill-card"><div class="skill-heading"><svg class="icon"><use href="#i-db"/></svg><span>01</span></div><h3 data-en="Backend &amp; database">Backend &amp; dữ liệu</h3><p data-en="My primary focus for building applications and handling business logic.">Hướng phát triển chính khi xây dựng ứng dụng và xử lý nghiệp vụ.</p><ul class="tags"><li>Java 21</li><li>OOP</li><li>Spring Boot</li><li>Spring MVC</li><li>JPA / Hibernate</li><li>SQL Server</li></ul></article><article class="skill-card"><div class="skill-heading"><svg class="icon"><use href="#i-code"/></svg><span>02</span></div><h3>Frontend</h3><p data-en="Build clear interfaces and connect them to application data.">Xây dựng giao diện rõ ràng và kết nối dữ liệu của ứng dụng.</p><ul class="tags"><li>HTML / CSS</li><li>JavaScript</li><li>Thymeleaf</li><li>Bootstrap</li><li>React</li><li>React Router</li><li>Axios</li></ul></article><article class="skill-card"><div class="skill-heading"><svg class="icon"><use href="#i-server"/></svg><span>03</span></div><h3 data-en="Tools &amp; deployment">Công cụ &amp; triển khai</h3><p data-en="From source control and automated builds to running applications.">Từ quản lý mã nguồn, tự động build đến vận hành ứng dụng.</p><ul class="tags"><li>Git / GitHub</li><li>Maven</li><li>GitHub Actions</li><li>Docker Compose</li><li>Ubuntu</li><li>Nginx</li></ul></article></div></section>
+
+    <section class="section shell about" id="about" aria-labelledby="about-title"><div class="about-copy"><p class="section-index">04 / ABOUT ME</p><h2 id="about-title" data-en="Behind the code.">Một chút về mình.</h2><p data-en="I'm Hoang Van Son, a Software Engineering student at FPT University since 2023, pursuing Java Backend development. I learn by building applications that solve practical problems.">Mình là Hoàng Văn Sơn, sinh viên Kỹ thuật phần mềm tại Đại học FPT từ năm 2023, định hướng phát triển Java Backend. Mình học qua việc xây dựng ứng dụng để giải quyết những bài toán thực tế.</p><p data-en="My studies cover Java and OOP (PRO192, LAB211), databases (DBI202), Java web applications (PRJ301), software requirements and testing. I completed FER202 (Front-End Web Development with React) in Fall 2026. I am now learning to connect a React frontend to a Spring Boot backend through REST APIs.">Nền tảng của mình gồm Java và OOP (PRO192, LAB211), cơ sở dữ liệu (DBI202), ứng dụng Java Web (PRJ301), cùng phân tích yêu cầu và kiểm thử phần mềm. Mình đã hoàn thành môn FER202 (Phát triển Frontend với React) vào kỳ Fall 2026. Hiện mình đang học cách kết nối giao diện React với backend Spring Boot qua REST API.</p><p data-en="In SWP391 (Software Development Project), I taught myself Spring Boot while building VietFreshHub. I applied it to backend features such as batch inventory management and prepared to defend the project before the review panel.">Trong môn SWP391 (Dự án phát triển phần mềm), mình tự học Spring Boot qua quá trình làm VietFreshHub. Mình áp dụng kiến thức đó vào phần backend, trong đó có quản lý tồn kho theo lô, và chuẩn bị bảo vệ đồ án trước hội đồng.</p><p data-en="On the frontend, I used HTML, CSS and JavaScript to build interfaces for Ve Binh So and Bach Khoa K3 Refrigeration.">Về frontend, mình đã dùng HTML, CSS và JavaScript để xây dựng giao diện cho Vệ Binh Số và Điện lạnh Bách Khoa K3.</p><a class="text-link" href="#contact"><span data-en="Let's connect">Kết nối với mình</span><svg class="icon"><use href="#i-arrow"/></svg></a></div><div class="profile-panel"><div class="profile-panel-top"><span class="identity-mark" aria-hidden="true">HVS</span><div><strong>Hoàng Văn Sơn</strong><span>Java Backend Developer</span></div><span class="mono">/ PROFILE</span></div><dl class="profile-facts"><div><dt data-en="Education">Học vấn</dt><dd data-en="FPT University · Since 2023">Đại học FPT · Từ 2023</dd></div><div><dt data-en="Major">Chuyên ngành</dt><dd data-en="Software Engineering">Kỹ thuật phần mềm</dd></div><div><dt data-en="Current semester">Kỳ chuyên ngành</dt><dd data-en="Semester 5 · Fall 2026">Kỳ 5 · Fall 2026</dd></div><div><dt data-en="English">Tiếng Anh</dt><dd>B2 · VSTEP</dd></div><div><dt data-en="Location">Địa chỉ</dt><dd data-en="Hong Van, Hanoi, Vietnam">Hồng Vân, Hà Nội</dd></div><div><dt data-en="Looking for">Mong muốn</dt><dd class="profile-status"><i></i><span data-en="Java Backend internship">Thực tập Java Backend</span></dd></div></dl></div></section>
+
+    <section class="education shell" id="education" aria-labelledby="education-title"><div class="section-heading"><div><p class="section-index">ACADEMIC FOUNDATION</p><h2 id="education-title" data-en="What I have been learning.">Nền tảng từ những môn học.</h2><p class="section-description" data-en="Selected coursework supporting my Java Backend and web development focus.">Các môn học gắn với định hướng Java Backend và phát triển web của mình.</p></div><span class="section-coordinate">FPT UNIVERSITY / 2025 — 2026</span></div><div class="course-grid"><article class="course-group"><h3 data-en="Programming & algorithms">Lập trình & thuật toán</h3><p class="course-description" data-en="Java, object-oriented programming and problem solving.">Java, lập trình hướng đối tượng và tư duy giải quyết vấn đề.</p><ul class="course-list"><li><div class="course-title"><span class="course-code">PRF192</span><span data-en="Programming Fundamentals">Cơ sở lập trình</span></div><div class="course-meta"><span>Spring 2025</span><span class="course-status" data-en="Completed">Đã hoàn thành</span></div></li><li><div class="course-title"><span class="course-code">PRO192</span><span data-en="Object-Oriented Programming">Lập trình hướng đối tượng</span></div><div class="course-meta"><span>Summer 2025</span><span class="course-status" data-en="Completed">Đã hoàn thành</span></div></li><li><div class="course-title"><span class="course-code">CSD201</span><span data-en="Data Structures and Algorithms">Cấu trúc dữ liệu & giải thuật</span></div><div class="course-meta"><span>Fall 2025</span><span class="course-status" data-en="Completed">Đã hoàn thành</span></div></li><li><div class="course-title"><span class="course-code">LAB211</span><span data-en="OOP with Java Lab">Thực hành OOP với Java</span></div><div class="course-meta"><span>Fall 2025</span><span class="course-status" data-en="Completed">Đã hoàn thành</span></div></li></ul></article><article class="course-group"><h3 data-en="Web & databases">Web & cơ sở dữ liệu</h3><p class="course-description" data-en="From interface design to Java web applications and data.">Từ thiết kế giao diện tới ứng dụng Java Web và dữ liệu.</p><ul class="course-list"><li><div class="course-title"><span class="course-code">WED201c</span><span data-en="Web Design">Thiết kế Web</span></div><div class="course-meta"><span>Summer 2025</span><span class="course-status" data-en="Completed">Đã hoàn thành</span></div></li><li><div class="course-title"><span class="course-code">DBI202</span><span data-en="Introduction to Databases">Nhập môn cơ sở dữ liệu</span></div><div class="course-meta"><span>Fall 2025</span><span class="course-status" data-en="Completed">Đã hoàn thành</span></div></li><li><div class="course-title"><span class="course-code">PRJ301</span><span data-en="Java Web Application Development">Phát triển ứng dụng Java Web</span></div><div class="course-meta"><span>Spring 2026</span><span class="course-status" data-en="Completed">Đã hoàn thành</span></div></li><li><div class="course-title"><span class="course-code">FER202</span><span data-en="Front-End Web Development with React">Phát triển Frontend với React</span></div><div class="course-meta"><span>Fall 2026</span><span class="course-status" data-en="Completed">Đã hoàn thành</span></div></li></ul></article><article class="course-group"><h3 data-en="Software delivery & teamwork">Quy trình & làm việc nhóm</h3><p class="course-description" data-en="Requirements, testing and hands-on software project work.">Yêu cầu phần mềm, kiểm thử và thực hành phát triển dự án.</p><ul class="course-list"><li><div class="course-title"><span class="course-code">SWE202c</span><span data-en="Introduction to Software Engineering">Nhập môn kỹ thuật phần mềm</span></div><div class="course-meta"><span>Spring 2026</span><span class="course-status" data-en="Completed">Đã hoàn thành</span></div></li><li><div class="course-title"><span class="course-code">SSG104</span><span data-en="Communication and In-Group Working Skills">Giao tiếp & làm việc nhóm</span></div><div class="course-meta"><span>Spring 2026</span><span class="course-status" data-en="Completed">Đã hoàn thành</span></div></li><li><div class="course-title"><span class="course-code">SWP391</span><span data-en="Software Development Project">Dự án phát triển phần mềm</span></div><div class="course-meta"><span>Fall 2026</span><span class="course-status" data-en="Completed">Đã hoàn thành</span></div></li><li><div class="course-title"><span class="course-code">SWR302</span><span data-en="Software Requirement">Yêu cầu phần mềm</span></div><div class="course-meta"><span>Fall 2026</span><span class="course-status" data-en="Completed">Đã hoàn thành</span></div></li><li><div class="course-title"><span class="course-code">SWT301</span><span data-en="Software Testing">Kiểm thử phần mềm</span></div><div class="course-meta"><span>Fall 2026</span><span class="course-status" data-en="Completed">Đã hoàn thành</span></div></li></ul></article></div></section>
+
+    <section class="section shell contact-section" id="contact" aria-labelledby="contact-title">
       <div class="contact-panel">
-        <div>
-          <p class="eyebrow">Liên hệ</p>
-          <h2 id="contact-title">Trao đổi với mình<span class="accent">.</span></h2>
-          <dl class="contact-details">
-            <div><dt>Email</dt><dd><a id="email-address" href="mailto:sonhv2k5@gmail.com">sonhv2k5@gmail.com</a></dd></div>
-            <div><dt>Website</dt><dd><a href="https://sonhg84.ap.vn/" target="_blank" rel="noopener noreferrer">sonhg84.ap.vn <span aria-hidden="true">↗</span></a></dd></div>
-            <div><dt>Điện thoại</dt><dd><a href="tel:+84359107806">0359107806</a></dd></div>
-            <div><dt>Địa chỉ</dt><dd>Hồng Vân, Hà Nội</dd></div>
-          </dl>
-        </div>
-        <div class="contact-actions">
-          <div class="actions">
-            <a class="button button-primary" href="mailto:sonhv2k5@gmail.com">Gửi email <span aria-hidden="true">↗</span></a>
-            <button class="button button-secondary" id="copy-email" type="button" hidden>Sao chép email</button>
-          </div>
-          <p class="copy-feedback" id="copy-feedback" role="status"></p>
-        </div>
+        <p class="section-index">05 / GET IN TOUCH</p>
+        <h2 id="contact-title" data-en="Let's build something useful.">Cùng tạo nên điều hữu ích.</h2>
+        <p class="contact-description" data-en="I'm looking for an internship where I can learn, contribute and grow.">Mình đang tìm cơ hội thực tập để học hỏi, đóng góp và phát triển.</p>
+        <div class="contact-inline"><a class="contact-email" id="email-address" href="mailto:sonhv2k5@gmail.com">sonhv2k5@gmail.com</a><button class="copy-inline" id="copy-email" type="button" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M15 8V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h4"/></svg><span data-en="Copy">Sao chép</span></button><span class="contact-divider" aria-hidden="true"></span><a class="contact-phone" href="tel:+84359107806">(+84) 359 107 806</a><span class="copy-feedback" id="copy-feedback" role="status"></span></div>
+        <div class="contact-socials"><a class="contact-pill" href="https://github.com/SonHg84" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a><a class="contact-pill" href="https://www.linkedin.com/in/hoang-son-7296b1351/" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="shell footer-inner">
-      <span>Hoàng Văn Sơn</span>
-      <a class="text-link link-muted" href="#top">Về đầu trang <span aria-hidden="true">↑</span></a>
-    </div>
-  </footer>
+  <footer class="site-footer"><div class="shell footer-inner"><a class="footer-brand" href="#top"><span class="identity-mark identity-mark--footer" aria-hidden="true">HVS</span><span>Hoàng Văn Sơn <span class="muted">/</span> SonHg84</span></a><span class="footer-note" data-en="Built with curiosity. Improved with every commit.">Xây dựng bằng sự tò mò. Cải thiện qua từng commit.</span><div class="footer-links"><a class="icon-button" href="mailto:sonhv2k5@gmail.com" aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a><a class="icon-button" href="https://github.com/SonHg84" target="_blank" rel="noopener noreferrer" aria-label="GitHub SonHg84"><svg class="icon"><use href="#i-github"/></svg></a><a class="domain-link" href="https://sonhg84.ap.vn/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-globe"/></svg>sonhg84.ap.vn</a><a class="icon-button back-top" href="#top" aria-label="Về đầu trang">↑</a></div></div></footer>
 
-  <dialog class="image-dialog" id="image-dialog" aria-labelledby="image-title">
-    <div class="dialog-top">
-      <h2 id="image-title"></h2>
-      <form method="dialog"><button class="dialog-close" type="submit" aria-label="Đóng ảnh">×</button></form>
-    </div>
-    <img id="preview-image" alt="">
-  </dialog>
+  <dialog class="image-dialog" id="image-dialog" aria-labelledby="image-title"><div class="dialog-top"><h2 id="image-title"></h2><form method="dialog"><button class="dialog-close" type="submit" aria-label="Đóng ảnh">×</button></form></div><img id="preview-image" alt=""></dialog>
 </body>
 </html>
+
